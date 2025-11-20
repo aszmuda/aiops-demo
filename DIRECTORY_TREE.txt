@@ -1,0 +1,57 @@
+AIOps Demo - Directory Structure
+================================
+
+aiops-demo/
+│
+├── README.md                      # Main project documentation
+├── QUICKSTART.md                  # Quick start guide
+├── PROJECT_STRUCTURE.md           # Detailed structure documentation
+├── DIRECTORY_TREE.txt            # This file
+│
+├── .gitignore                    # Git ignore rules (Python + Node.js)
+│
+├── backend/                      # Backend component (Python/FastAPI)
+│   ├── README.md                # Backend documentation
+│   ├── ARCHITECTURE.md          # Technical architecture
+│   ├── AGENT_INSTRUCTIONS_GUIDE.md  # Agent customization guide
+│   ├── MCP_TOOLS_GUIDE.md       # MCP tools integration guide
+│   ├── CONVERSATIONS_API.md     # Conversations API guide
+│   │
+│   ├── .python-version          # Python 3.12
+│   ├── pyproject.toml           # Python dependencies (uv)
+│   ├── env.template             # Environment variables template
+│   ├── run.py                   # Application entry point
+│   │
+│   └── app/                     # Application source code
+│       ├── __init__.py         # Package initialization
+│       ├── main.py             # FastAPI application & endpoints
+│       ├── config.py           # Configuration management
+│       ├── database.py         # Database models & setup
+│       ├── models.py           # Pydantic models
+│       └── llama_integration.py # Llama Stack integration
+│
+└── frontend/                    # Frontend component (Streamlit)
+    ├── README.md               # Frontend documentation
+    ├── app.py                  # Main Streamlit application
+    ├── pyproject.toml          # Python dependencies (uv-managed)
+    ├── .python-version         # Python version specification
+    ├── env.template            # Environment configuration
+    ├── run.sh                  # Run script
+    └── package.json            # Package metadata
+
+
+Generated Files (Ignored by Git)
+=================================
+
+backend/
+├── .env                        # Environment configuration
+├── data/
+│   └── event_store.db         # SQLite database
+├── __pycache__/               # Python bytecode
+└── .venv/                     # Virtual environment (if used)
+
+frontend/
+├── node_modules/              # Node.js dependencies
+├── dist/                      # Build output
+└── .next/                     # Next.js cache (if used)
+
